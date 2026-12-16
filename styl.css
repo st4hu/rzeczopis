@@ -1,0 +1,15 @@
+:root{--tlo:#f6f3ec;--tekst:#1f1d1a;--szary:#6b665e;--akcent:#b4532a;--linia:#ddd6c8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--tlo);color:var(--tekst);font:17px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:720px;margin:0 auto;padding:56px 24px 72px}
+header{border-bottom:2px solid var(--tekst);padding-bottom:16px;margin-bottom:32px}
+.marka{font:600 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--akcent)}
+h1{font-size:34px;line-height:1.2;margin:10px 0 0}
+h2{font-size:22px;margin:40px 0 8px}
+h3{font:600 15px/1.4 system-ui,sans-serif;margin:24px 0 4px}
+p,li{margin:0 0 12px}
+a{color:var(--akcent)}
+nav{font:14px system-ui,sans-serif;margin-top:14px}
+nav a{margin-right:18px}
+.jezyk{font:600 12px/1 system-ui,sans-serif;letter-spacing:.12em;color:var(--szary);text-transform:uppercase;border-top:1px solid var(--linia);padding-top:28px;margin-top:48px}
+footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--linia);font:13px system-ui,sans-serif;color:var(--szary)}
